@@ -1,0 +1,9 @@
+Intent: `setup`
+
+Relevant notes:
+- From `rust-candle-gateway`: ## Test ```bash cargo test cargo check ```
+- From `rust-candle-gateway`: ## Current status - The default engine is mock-based. - The repo does not include model weights or a tokenizer. - The `InferenceEngine` trait is the extension point for a future Candle-backed engine.
+- From `rust-candle-gateway`: ## Run ```bash cargo run -- --host 127.0.0.1 --port 8090 ```
+
+Suggested next step:
+Run the documented install/test command first, then paste the exact failing command if it breaks.

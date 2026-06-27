@@ -1,0 +1,5 @@
+{"id":"rust-tests","question":"How do I run tests for the Rust Candle gateway?","must_include":["cargo test","cargo check","rust-candle-gateway"],"intent":"setup"}
+{"id":"sglang-localhost","question":"The SGLang benchmark cannot connect to localhost. What should I check?","must_include":["localhost","local network","server"],"intent":"debug"}
+{"id":"flashinfer-numpy","question":"How do I run the FlashInfer benchmark without a CUDA GPU?","must_include":["numpy","backend","flashinfer-kernel-bench"],"intent":"benchmark"}
+{"id":"onboarding","question":"I am new to these repos. What order should I try them in?","must_include":["sglang-observability-router","flashinfer-kernel-bench","rust-candle-gateway"],"intent":"onboarding"}
+
