@@ -40,7 +40,8 @@ def classify_node(state: SupportState) -> SupportState:
         intent = "benchmark"
     if any(term in question for term in ["error", "cannot", "fail", "debug", "permission", "localhost"]):
         intent = "debug"
-    if any(term in question for term in ["new", "onboard", "order", "first", "try them"]):
+    onboarding_terms = ["new to these repos", "onboard", "what order", "which order", "try them"]
+    if any(term in question for term in onboarding_terms):
         intent = "onboarding"
     return {"intent": intent, "trace": [*state.get("trace", []), f"classify:{intent}"]}
 

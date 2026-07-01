@@ -1,0 +1,8 @@
+{
+  "id": "GITHUB-17",
+  "source": "github_issues",
+  "priority": "medium",
+  "title": "Run the Rust gateway tests before endpoint changes",
+  "labels": ["setup", "rust"],
+  "body": "I cloned rust-candle-gateway and want to validate it before changing the mock completion endpoint. Which commands should I run first?"
+}
